@@ -10,7 +10,7 @@ public class DataprocessorClient {
 
     public String fetchDataprocessor(String id) {
         return client.get()
-                .uri("/dataprocessor/" + id)
+                .uri("/v2/dataprocessor/" + id)
                 .retrieve()
                 .bodyToMono(String.class)
                 .block();
