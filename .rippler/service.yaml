@@ -1,0 +1,5 @@
+service: alert-service
+organization: nanogrid-systems
+version: 1.0.0
+dependencies:
+  - data-processor
